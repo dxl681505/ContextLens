@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="provider_options">
+        <item>OpenAI</item>
+        <item>DeepSeek</item>
+        <item>Gemini</item>
+    </string-array>
+</resources>
